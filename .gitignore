@@ -4,3 +4,4 @@ Backend/uploads/
 Backend/node_modules/
 *.mkv
 *.exe
+.env
