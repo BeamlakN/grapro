@@ -1,0 +1,6 @@
+.qodo
+new/
+Backend/uploads/
+Backend/node_modules/
+*.mkv
+*.exe
